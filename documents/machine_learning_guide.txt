@@ -1,0 +1,39 @@
+Introduction to Machine Learning
+
+Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It focuses on developing algorithms that can identify patterns, make decisions, and improve their performance over time.
+
+Supervised Learning
+
+Supervised learning is a type of machine learning where the model is trained on labeled data. The algorithm learns a mapping from input features to output labels by minimizing the prediction error. Common examples include linear regression for continuous outputs and classification algorithms like logistic regression and decision trees for categorical outputs. Applications include email spam detection, image classification, and house price prediction.
+
+Unsupervised Learning
+
+Unsupervised learning involves training a model on unlabeled data. The goal is to discover hidden structure or patterns in the data without predefined labels. Clustering algorithms like K-Means and hierarchical clustering group similar data points together. Dimensionality reduction techniques such as Principal Component Analysis (PCA) reduce the number of features while preserving important information. Applications include customer segmentation, anomaly detection, and recommendation systems.
+
+Neural Networks and Deep Learning
+
+A neural network is a computational model inspired by the biological neural networks of the human brain. It consists of layers of interconnected nodes (neurons) that process information. Deep learning refers to neural networks with many hidden layers, enabling them to learn complex representations from raw data. Convolutional Neural Networks (CNNs) excel at image recognition tasks. Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks are designed for sequential data such as text and time series. Transformers are the foundation of modern NLP models like BERT and GPT.
+
+Natural Language Processing
+
+Natural Language Processing (NLP) is the field of AI that focuses on the interaction between computers and human language. Key tasks include text classification, named entity recognition, machine translation, question answering, and text summarization. Tokenization splits text into individual tokens such as words or subwords. Word embeddings like Word2Vec and GloVe represent words as dense vectors in a continuous space. Transformer-based models like BERT (Bidirectional Encoder Representations from Transformers) have revolutionized NLP by enabling deep contextual understanding.
+
+Reinforcement Learning
+
+Reinforcement learning is a paradigm where an agent learns to interact with an environment by taking actions and receiving rewards or penalties. The agent's goal is to maximize cumulative reward over time. Key concepts include the Markov Decision Process (MDP), Q-learning, and policy gradient methods. Applications include game playing (AlphaGo, OpenAI Five), robotics, and autonomous vehicle navigation.
+
+Model Evaluation
+
+Evaluating machine learning models is critical to understand their performance. Common metrics include accuracy for classification tasks, mean squared error (MSE) and root mean squared error (RMSE) for regression tasks, precision, recall, and F1 score for imbalanced classification, and area under the ROC curve (AUC-ROC). Cross-validation splits data into multiple folds to provide a more reliable estimate of model generalization performance. Overfitting occurs when a model performs well on training data but poorly on unseen data, while underfitting means the model is too simple to capture the underlying pattern.
+
+Feature Engineering
+
+Feature engineering is the process of using domain knowledge to create, transform, or select input features for machine learning models. Good features can significantly improve model performance. Techniques include normalization and standardization, one-hot encoding for categorical variables, polynomial features for capturing non-linear relationships, and feature selection methods like mutual information and recursive feature elimination.
+
+Transfer Learning
+
+Transfer learning involves taking a model pre-trained on a large dataset and fine-tuning it for a specific task with a smaller dataset. This approach is widely used in computer vision (using ImageNet pre-trained models) and NLP (using BERT, GPT, or RoBERTa). Transfer learning dramatically reduces training time and data requirements.
+
+Python for Machine Learning
+
+Python is the most popular programming language for machine learning and data science. Key libraries include NumPy for numerical computing, Pandas for data manipulation, Matplotlib and Seaborn for data visualization, Scikit-learn for classical machine learning algorithms, PyTorch and TensorFlow for deep learning, and HuggingFace Transformers for state-of-the-art NLP models.

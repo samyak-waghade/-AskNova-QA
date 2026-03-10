@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# HuggingFace model cache (large, downloaded on first run)
+~/.cache/huggingface/
+.cache/
+
+# FAISS index & passages (auto-regenerated on document upload)
+embeddings/faiss.index
+embeddings/passages.json
+
+# Database
+dataset/chat_history.db
+dataset/eval_results.json
+
+# Environment secrets
+.env
+*.env
+
+# Uploaded documents (user-specific)
+documents/*.pdf
+documents/*.docx
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
